@@ -18,4 +18,4 @@ if macd_buy and strategy.position_size == 0
     strategy.exit("Exit", "Long", stop=stop_price, limit=limit_price)
 
 // === VISUALIZATION ===
-plotshape(macd_buy, "Buy", location.belowbar, color.lime, shape.triangleup, size.normal) 
+plotshape(macd_buy, title="Buy", location=location.belowbar, color=color.lime, style=shape.triangleup, size=size.normal) 

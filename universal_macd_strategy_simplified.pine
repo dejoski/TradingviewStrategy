@@ -51,4 +51,4 @@ plot(strategy.position_size > 0 ? entry_price * profit_mult : na, "Target", colo
 plot(trail_active ? trail_stop : na, "Trail Stop", color=color.red, linewidth=2)
 
 // Entry signal
-plotshape(macd_bullish and strategy.position_size == 0, "Buy", location.belowbar, color.lime, shape.triangleup, size.normal) 
+plotshape(macd_bullish and strategy.position_size == 0, title="Buy", location=location.belowbar, color=color.lime, style=shape.triangleup, size=size.normal) 
